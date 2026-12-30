@@ -4,13 +4,19 @@ Gioco di carte a duello nel browser con i guerrieri di Mutant Chronicles. Proget
 
 ## Come si gioca
 
-- In ogni scontro c'è in palio una **Reliquia**. Al tuo turno devi superare la potenza dell'avversario oppure cedere.
-- **Assalto** e **Agguato** non si possono giocare nello stesso turno. La **Manovra** va bene con tutto.
+- In ogni scontro c'è in palio una **Reliquia**. Al tuo turno scegli: **Attacco**, cioè giocare carte fino a superare la potenza dell'avversario, o **Resa**.
+- **Vita** e **Morte** non si possono giocare nello stesso turno. **Oblio** va bene con tutto.
 - I guerrieri restano fino alla fine dello scontro, le Tattiche solo fino al tuo turno successivo.
-- La **Sfida** alza la posta: chi rifiuta cede subito, ma perde una sola Reliquia.
+- La **Sfida** alza la posta: chi rifiuta si arrende subito, ma perde una sola Reliquia.
 - Vince chi arriva per primo a 4 o a 6 Reliquie.
 
-Ci sono 4 fazioni da 24 carte (Bauhaus, Capitol, Fratellanza e Legione Oscura). Si gioca contro il computer, con 3 difficoltà, o in due sullo stesso schermo.
+## Che cosa c'è
+
+- 4 fazioni da 24 carte: Bauhaus, Capitol, Fratellanza e Legione Oscura.
+- Computer con 3 livelli più la difficoltà Mista, e partita in due sullo stesso schermo.
+- Campagna: 4 storie collegate, 20 battaglie, 8 finali.
+- Pacchetti con versioni speciali delle carte, trofei, titoli e dorsi. Solo estetica.
+- Account, partite online, amici, classifica e spettatori (serve un progetto Firebase).
 
 ## Immagini delle carte
 
