@@ -15,7 +15,7 @@ Gioco di carte a duello nel browser con i guerrieri di Mutant Chronicles. Proget
 - 7 fazioni con un mazzo base da 24 carte: Bauhaus, Capitol, Imperial, Mishima, Cybertronic, Fratellanza e Legione Oscura.
 - Mazzi personalizzati, fino a 3 per fazione. Ogni fazione ha 8 carte extra che si sbloccano giocando.
 - Missioni del giorno e della settimana, collezione, gradi e statistiche dei mazzi.
-- Computer con 3 livelli più la difficoltà Mista, e partita in due sullo stesso schermo.
+- Computer con 3 livelli più la difficoltà Mista.
 - Campagna: 4 storie collegate, 20 battaglie, 8 finali.
 - Pacchetti con versioni speciali delle carte, trofei, titoli e dorsi. Solo estetica.
 - Account, partite online, amici, classifica e spettatori (serve un progetto Firebase).
