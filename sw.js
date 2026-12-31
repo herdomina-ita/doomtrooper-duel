@@ -1,5 +1,5 @@
 // Doomtrooper Duel: rete prima (per avere sempre l'ultima revisione), cache se offline.
-const CACHE = 'dtduel-v15';
+const CACHE = 'dtduel-v16';
 const FILES = ['./', './index.html', './unrar.js', './manifest.json', './icon-192.png', './icon-512.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(self.clients.claim()); });
