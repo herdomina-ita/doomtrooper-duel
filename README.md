@@ -27,3 +27,5 @@ Le illustrazioni originali **non sono incluse**. Dalla schermata *Immagini* si c
 ## Crediti
 
 Meccaniche ispirate a *Skyrift* di Richard Garfield (Origames). Fazioni, effetti e testi delle carte sono scritti per questo gioco. Personaggi e ambientazione di Mutant Chronicles appartengono ai rispettivi proprietari.
+
+Carattere dei titoli: *Copperplate CC* di The Cowboy Collective, licenza SIL Open Font License 1.1 (`OFL-CopperplateCC.txt`).
